@@ -7,6 +7,18 @@
 
 Experienced Software Engineer with a proven track record in IT, computer software, healthcare, industrial automation, and automotive industries. Expertise in software development, systems engineering, IT operations, and embedded systems. Skilled in architecting cost-effective, high-value systems for electric vehicles, IT infrastructure, and automated embedded platforms. Strong background in Mechanical, Electronics, and Computer Engineering from a Bachelor of Engineering (B.E.) in Mechatronics.
 
+### Professional Experience
+
+1. Device Engineering Specialist | TATA ELXSI – (2025 to Present)
+   1.0. Software Development Engineer | prpl Foundation – Open Source
+   1.1. Software Engineering Specialist | GE HealthCare – Contractual
+2. Lead Software Engineer (Firmware) | Pricol Ltd / Infiquity Auto Technologies – Contractual | (July 2024 to Dec 2024)
+3. Senior Staff Software Engineer (Firmware) | Hero MotoCorp / TrakNTell – Contractual | (Mar 2024 to Jul 2024)
+4. Embedded Software / Systems Architect | PVG Automotive Pvt. Ltd. – Full-Time | (May 2022 to March 2024)
+5. Data Center Engineer | Multiple Projects / Third-Party Payroll Contract | (June 2021 to May 2022)
+6. Software Engineer | LiserHive Technologies – Full-Time Position | (September 2017 to May 2021)
+7. Systems Engineer | Eparck Digital Solutions – Full-Time Position | (May 2015 to July 2017)
+
 ### EXPERIENCE / PROJECTS
 
 **Software Development Engineer** | prpl Foundation / TATA ELXSI – Open Source | Jan 2026 - Present
@@ -27,7 +39,7 @@ Tools: C/C++, Embedded Linux, OpenWrt, prplOS, DNS, TCP/IP, Shell, TR-181, AMX, 
 **Software Engineering Specialist** | GE HealthCare / TATA ELXSI – Contractual | Feb 2025 – Dec 2025
 **Project:** Maternal and Fetal Monitoring Systems ([gehealthcare.com/products/maternal-infant-care](https://gehealthcare.com/products/maternal-infant-care))
 
-- **Developed GUI application software and test automation for Maternal and Fetal Monitoring Systems; integrated cryptographic libraries and automated certificate management to secure patient data; improved code quality and unit test coverage using static analysis and coverage tools; validated safety-critical modules per FDA 510(k); automated test scripts and integrated CI/CD pipelines; collaborated on testing, documentation and ALM workflows; ensured regulatory compliance and participated in FMEA; received Appreciation Award for successfully completing Final Design Review (FDR) milestone.**
+- **Developed GUI application software and test automation for Maternal and Fetal Monitoring Systems; Resolved latency spikes and data loss under load by fixing critical thread-synchronization bugs caused by complex control flow, variable loop-iteration latency and interval timers; integrated cryptographic libraries and automated certificate management to secure patient data; improved code quality and unit test coverage using static analysis and coverage tools; validated safety-critical modules per FDA 510(k); automated test scripts and integrated CI/CD pipelines; collaborated on testing, documentation and ALM workflows; ensured regulatory compliance and participated in FMEA; received Appreciation Award for successful completion of Final Design Review (FDR) milestone.**
 
 **Tools & Technologies:** Embedded C++, Ruby, Batch Script, Python, BareMetal, STM32, Keil IDE, GitHub Copilot, Coverity Static Analysis, Bullseye Coverage, Rally, Jira Confluence, GitLab, WinSCP, PyCharm, Git, Code Collaborator, ALM, MWS, Makefile, ARM CC toolchain.
 

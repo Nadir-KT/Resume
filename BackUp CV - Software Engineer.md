@@ -151,7 +151,7 @@ Key Strengths: Firmware Architecture & FOTA Systems, EV Instrument Clusters, Aut
 
 * **GUI Application Development:** Developed GUI-based application software with integrated test instructions and transparent result reporting tailored to the specific needs of the Advanced Manufacturing Engineering team, improving test workflow.
 * **Cryptographic Integration & Security:** Automated certificate management; integrated cryptographic libraries (**AtmelCryptoLib, STM32CryptoLib, OpenSSL**) to secure patient data.
-* **Code Quality & Testing:** Fixed critical bugs; raised unit test coverage by 25%; integrated Coverity static analysis and Bullseye coverage automation scripts into CI/CD pipelines, reducing escaped defects.
+* **Code Quality & Testing:** Resolved latency spikes and data loss under load by fixing critical thread-synchronization bugs caused by complex control flow, variable loop-iteration latency and interval timers; raised unit test coverage by 25%; integrated Coverity static analysis and Bullseye coverage automation scripts into CI/CD pipelines, reducing escaped defects.
 * **Automation & CI/CD:** Wrote batch/Ruby/Python test scripts, reducing regression test execution time by eliminating redundant process steps; integrated scripts into **CI pipelines** for repeatable and validated releases.
 * **Cross-Functional Collaboration:** Worked with manufacturing, validation, and documentation teams in Agile workflows and process improvements (**ALM, UVP, DRB,** code reviews).
 * **Regulatory Compliance:** Supported IEC 62304 compliance and adherence to medical standards through FMEA participation, **Application Lifecycle Management (ALM)** workflows, and structured code reviews.
